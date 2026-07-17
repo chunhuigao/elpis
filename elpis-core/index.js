@@ -61,7 +61,7 @@ module.exports = {
     try {
       require(`${app.businessDir}${sep}global-middleware`)(app);
     } catch (error) {
-      console.log('global-middleware load error', error);
+      console.log('global-middleware load error');
     }
 
     // 注册路由，小细节，路由要最后加载

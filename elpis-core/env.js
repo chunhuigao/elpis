@@ -6,7 +6,7 @@ module.exports = (app) => {
     },
     // 判断是否是测试环境
     isBeta() {
-      return process.env._ENV === 'bate';
+      return process.env._ENV === 'beta';
     },
     // 判断是否是生产环境
     isProd() {
