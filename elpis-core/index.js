@@ -51,6 +51,7 @@ module.exports = {
 
     // 加载配置
     configLoader(app);
+    console.log('app.config', app.config);
 
     // 加载扩展
     extendLoader(app);
