@@ -6,6 +6,20 @@ const { sep } = path;
 
 const env = require('./env');
 
+const middlewareLoader = require('./loader/middleware');
+
+const routerSchemeLoader = require('./loader/router-scheme');
+
+const routerLoader = require('./loader/router');
+
+const serviceLoader = require('./loader/service');
+
+const configLoader = require('./loader/config');
+
+const extendLoader = require('./loader/extend');
+
+const controllerLoader = require('./loader/controller');
+
 module.exports = {
   start(options = {}) {
     const app = new Koa();
@@ -17,8 +31,31 @@ module.exports = {
     // 业务路径
     app.businessDir = path.resolve(app.baseDir, `.${sep}app`);
 
-    // 环境
+    // 初始化环境配置
     app.env = env(app);
+
+    // 加载中间件
+    middlewareLoader(app);
+
+    // 加载路由方案
+    routerSchemeLoader(app);
+
+    // 加载控制器
+    controllerLoader(app);
+
+    // 加载服务
+    serviceLoader(app);
+
+    // 加载配置
+    configLoader(app);
+
+    // 加载扩展
+    extendLoader(app);
+
+    // 注册路由，小细节，路由要最后加载
+    routerLoader(app);
+
+    console.log('elpis-core start');
 
     const ip = process.env.IP || '0.0.0.0';
     const port = process.env.port || 3001;
