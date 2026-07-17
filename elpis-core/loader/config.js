@@ -26,9 +26,8 @@ module.exports = (app) => {
       path.resolve(configDir, `.${sep}config.default.js`),
     );
   } catch (error) {
-    console.log('default config not found:', error);
+    console.log('default config not found');
   }
-  console.log('configDir', defaultConfig);
 
   let envConfig = {};
   try {
@@ -40,7 +39,7 @@ module.exports = (app) => {
       envConfig = require(path.resolve(configDir, `.${sep}config.prod.js`));
     }
   } catch (error) {
-    console.log(`env config not found`, error);
+    console.log('env config not found');
   }
   // 覆盖并加载 config 配置
   app.config = Object.assign({}, defaultConfig, envConfig);
