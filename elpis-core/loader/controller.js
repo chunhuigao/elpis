@@ -36,7 +36,8 @@ module.exports = (app) => {
     for (let i = 0; i < fileNames.length; i++) {
       // 当找到最后一个文件名
       if (i === fileNames.length - 1) {
-        tempController[fileNames[i]] = require(path.resolve(file))(app);
+        const ControllerMoude = require(path.resolve(file))(app);
+        tempController[fileNames[i]] = new ControllerMoude();
       } else {
         if (!tempController[fileNames[i]]) {
           tempController[fileNames[i]] = {};

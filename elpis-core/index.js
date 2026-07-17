@@ -43,9 +43,11 @@ module.exports = {
 
     // 加载控制器
     controllerLoader(app);
+    console.log('app.controller', app.controller);
 
     // 加载服务
     serviceLoader(app);
+    console.log('app.service', app.service);
 
     // 加载配置
     configLoader(app);
