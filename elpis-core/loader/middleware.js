@@ -56,5 +56,6 @@ module.exports = (app) => {
       }
     }
   });
-  app.middleware = middlewares;
+
+  app.middlewares = middlewares;
 };
