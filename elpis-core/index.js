@@ -55,6 +55,7 @@ module.exports = {
 
     // 加载扩展
     extendLoader(app);
+    console.log('app.extend', app.extend);
 
     // 注册路由，小细节，路由要最后加载
     routerLoader(app);
