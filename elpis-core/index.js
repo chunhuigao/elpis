@@ -39,6 +39,7 @@ module.exports = {
 
     // 加载路由方案
     routerSchemeLoader(app);
+    console.log('app.routerScheme', app.routerScheme);
 
     // 加载控制器
     controllerLoader(app);
