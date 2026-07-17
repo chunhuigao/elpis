@@ -47,7 +47,7 @@ module.exports = (app) => {
     for (let i = 0; i < fileNames.length; i++) {
       // 当找到最后一个文件名
       if (i === fileNames.length - 1) {
-        middlewares[fileNames[i]] = require(path.resolve(file))(app);
+        tempMiddleware[fileNames[i]] = require(path.resolve(file))(app);
       } else {
         if (!tempMiddleware[fileNames[i]]) {
           tempMiddleware[fileNames[i]] = {};
