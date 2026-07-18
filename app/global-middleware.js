@@ -22,12 +22,17 @@ module.exports = (app) => {
   const koaBodyParser = require('koa-bodyparser');
   app.use(
     koaBodyParser({
-      enableTypes: ['json', 'form'],
+      enableTypes: ['json', 'form', 'text'],
       formLimit: '1000mb',
     }),
   );
 
   // 引入异常处理中间件
   app.use(app.middlewares.errorHandle);
+
+  // 引入参数验证中间件
   app.use(app.middlewares.appSignVerify);
+
+  // 引入参数验证中间件
+  app.use(app.middlewares.appParamsVerify);
 };

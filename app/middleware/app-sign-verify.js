@@ -26,7 +26,7 @@ module.exports = (app) => {
       !sign ||
       !st ||
       signetrue !== sign.toLowerCase() ||
-      Date.now() - Number(st) > 1000 * 60
+      Date.now() - Number(st) > 1000 * 600
     ) {
       ctx.status = 200;
       ctx.body = {

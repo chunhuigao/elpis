@@ -7,6 +7,7 @@
   </head>
   <body>
     <h1>Hello Koa page1</h1>
+    <h1>Hello Koa page1</h1>
     <input type="text" id="name" value="{{ env }}" />
     <button id="submit" onclick="submitForm()">提交</button>
     <button id="submit" onclick="submitForm2()">获取</button>
@@ -20,10 +21,18 @@
       console.log(error);
     }
     const submitForm = () => {
+      const signKey = '123456789key';
+      const st = Date.now();
+
       axios
         .request({
-          url: '/api/project/list',
+          url: '/api/project/list?page=1&pageSize=10',
           method: 'get',
+          data: { page: 1, pageSize: 10 },
+          headers: {
+            s_sign: md5(`${signKey}_${st}`),
+            s_t: st,
+          },
         })
         .then((res) => {
           console.log(res.data);

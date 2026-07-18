@@ -8,7 +8,7 @@ const env = require('./env');
 
 const middlewareLoader = require('./loader/middleware');
 
-const routerSchemeLoader = require('./loader/router-scheme');
+const routerSchemasLoader = require('./loader/router-scheme');
 
 const routerLoader = require('./loader/router');
 
@@ -38,8 +38,8 @@ module.exports = {
     middlewareLoader(app);
 
     // 加载路由方案
-    routerSchemeLoader(app);
-    console.log('app.routerScheme done');
+    routerSchemasLoader(app);
+    console.log('app.routerSchemas done', app.routerSchemass);
 
     // 加载控制器
     controllerLoader(app);
