@@ -16,9 +16,15 @@ module.exports = (app) => {
   // 读取controller文件夹下的所有文件
   const controllerDir = path.resolve(app.businessDir, `.${sep}controller`);
   const fileList = glob.sync(
-    path.resolve(controllerDir, '.${sep}**${sep}**.js'),
+    path.resolve(controllerDir, `.${sep}**${sep}**.js`),
   );
 
+  console.log('fileList', fileList);
+  console.log(
+    'controller,1',
+    controllerDir,
+    path.resolve(controllerDir, '.${sep}**${sep}**.js'),
+  );
   // 遍历所有文件，加载到app.controller中
   const controller = {};
   fileList.forEach((file) => {
@@ -46,6 +52,6 @@ module.exports = (app) => {
       }
     }
   });
-
+  console.log('controller,2', controller);
   app.controller = controller;
 };
