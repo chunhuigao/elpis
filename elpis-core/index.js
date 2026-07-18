@@ -39,7 +39,7 @@ module.exports = {
 
     // 加载路由方案
     routerSchemeLoader(app);
-    console.log('app.routerScheme', app.routerScheme);
+    console.log('app.routerScheme done');
 
     // 加载控制器
     controllerLoader(app);
@@ -55,7 +55,7 @@ module.exports = {
 
     // 加载扩展
     extendLoader(app);
-    console.log('app.extend', app.extend);
+    console.log('app.extend done');
 
     // 注册全局中间件
 

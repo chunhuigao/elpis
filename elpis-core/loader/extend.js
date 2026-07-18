@@ -18,8 +18,6 @@ module.exports = (app) => {
   const extendDir = path.resolve(app.businessDir, `.${sep}extend`);
   const fileList = glob.sync(path.resolve(extendDir, `.${sep}**${sep}**.js`));
 
-  // 遍历所有文件，加载到app.extend中
-  const extend = {};
   fileList.forEach((file) => {
     // 提取文件名
     let fileName = path.resolve(file);
@@ -37,8 +35,8 @@ module.exports = (app) => {
         return;
       }
     }
-    extend[fileName] = require(path.resolve(file))(app);
-  });
 
-  app.extend = extend;
+    // 以当前文件名挂载到app上
+    app[fileName] = require(path.resolve(file))(app);
+  });
 };

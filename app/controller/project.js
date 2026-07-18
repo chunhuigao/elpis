@@ -14,6 +14,7 @@ module.exports = (app) => {
     async postProjectList(ctx) {
       const { project: projectService } = app.service;
       const res = await projectService.getProjectList();
+      app.logger.info(res);
       this.success(ctx, res);
     }
   };
