@@ -4,4 +4,8 @@ module.exports = (app, router) => {
     '/api/project/list',
     projectController.getProjectList.bind(projectController),
   );
+  router.post(
+    '/api/project/list',
+    projectController.postProjectList.bind(projectController),
+  );
 };
