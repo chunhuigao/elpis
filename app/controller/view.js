@@ -9,7 +9,10 @@ module.exports = (app) => {
      * @param {*} template
      */
     randerPage(ctx) {
-      ctx.render(`output/entry.${ctx.params.page}`);
+      ctx.render(`output/entry.${ctx.params.page}`, {
+        name: app.options.name,
+        env: app.env.getCurrentEnv(),
+      });
     }
   };
 };
