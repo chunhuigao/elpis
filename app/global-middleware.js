@@ -26,4 +26,7 @@ module.exports = (app) => {
       formLimit: '1000mb',
     }),
   );
+
+  // 引入异常处理中间件
+  app.use(app.middlewares.errorHandle);
 };

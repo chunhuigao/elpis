@@ -46,3 +46,189 @@
   { id: 8, name: '项目8' },
   { id: 9, name: '项目9' }
 ]
+[2026-07-18T17:21:38.943] [ERROR] default - error.handle middleware TypeError: next is not a function
+    at Object.errorHandle (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/app/middleware/error-handle.js:9:13)
+    at module.exports (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/app/global-middleware.js:31:27)
+    at Object.start (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/elpis-core/index.js:63:62)
+    at Object.<anonymous> (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/index.js:3:11)
+    at Module._compile (node:internal/modules/cjs/loader:1734:14)
+    at Object..js (node:internal/modules/cjs/loader:1899:10)
+    at Module.load (node:internal/modules/cjs/loader:1469:32)
+    at Module._load (node:internal/modules/cjs/loader:1286:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:152:5)
+    at node:internal/main/run_main_module:33:47
+[2026-07-18T17:21:52.553] [ERROR] default - error.handle middleware TypeError: next is not a function
+    at Object.errorHandle (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/app/middleware/error-handle.js:9:13)
+    at module.exports (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/app/global-middleware.js:31:27)
+    at Object.start (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/elpis-core/index.js:63:62)
+    at Object.<anonymous> (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/index.js:3:11)
+    at Module._compile (node:internal/modules/cjs/loader:1734:14)
+    at Object..js (node:internal/modules/cjs/loader:1899:10)
+    at Module.load (node:internal/modules/cjs/loader:1469:32)
+    at Module._load (node:internal/modules/cjs/loader:1286:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:152:5)
+    at node:internal/main/run_main_module:33:47
+[2026-07-18T17:29:28.988] [ERROR] default - error.handle error {"cause":{},"isOperational":true}
+[2026-07-18T17:29:29.026] [ERROR] default - error.handle error-- status --  undefined
+[2026-07-18T17:29:29.041] [ERROR] default - error.handle error-- message --  template not found: output/entry.layui.css.map.tpl
+[2026-07-18T17:29:29.041] [ERROR] default - error.handle error-- stack --  Error: template not found: output/entry.layui.css.map.tpl
+    at createTemplate (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:234:15)
+    at next (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/lib.js:260:7)
+    at handle (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:267:11)
+    at /Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:276:9
+    at next (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/lib.js:258:7)
+    at Object.asyncIter (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/lib.js:263:3)
+    at Environment.getTemplate (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:259:9)
+    at Environment.render (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:295:10)
+    at Environment.promisified [as renderAsync] (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/bluebird@3.7.2/node_modules/bluebird/js/release/promisify.js:223:16)
+    at _callee$ (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/koa-nunjucks-2@3.0.2/node_modules/koa-nunjucks-2/compiled.js:109:64)
+    at tryCatch (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/regenerator-runtime@0.11.1/node_modules/regenerator-runtime/runtime.js:62:40)
+    at Generator.invoke [as _invoke] (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/regenerator-runtime@0.11.1/node_modules/regenerator-runtime/runtime.js:296:22)
+    at prototype.<computed> [as next] (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/regenerator-runtime@0.11.1/node_modules/regenerator-runtime/runtime.js:114:21)
+    at step (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/babel-runtime@6.26.0/node_modules/babel-runtime/helpers/asyncToGenerator.js:17:30)
+    at /Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/babel-runtime@6.26.0/node_modules/babel-runtime/helpers/asyncToGenerator.js:35:14
+    at new Promise (<anonymous>)
+[2026-07-18T17:29:29.689] [ERROR] default - error.handle error {"cause":{},"isOperational":true}
+[2026-07-18T17:29:29.689] [ERROR] default - error.handle error-- status --  undefined
+[2026-07-18T17:29:29.690] [ERROR] default - error.handle error-- message --  template not found: output/entry.page3.tpl
+[2026-07-18T17:29:29.691] [ERROR] default - error.handle error-- stack --  Error: template not found: output/entry.page3.tpl
+    at createTemplate (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:234:15)
+    at next (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/lib.js:260:7)
+    at handle (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:267:11)
+    at /Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:276:9
+    at next (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/lib.js:258:7)
+    at Object.asyncIter (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/lib.js:263:3)
+    at Environment.getTemplate (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:259:9)
+    at Environment.render (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:295:10)
+    at Environment.promisified [as renderAsync] (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/bluebird@3.7.2/node_modules/bluebird/js/release/promisify.js:223:16)
+    at _callee$ (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/koa-nunjucks-2@3.0.2/node_modules/koa-nunjucks-2/compiled.js:109:64)
+    at tryCatch (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/regenerator-runtime@0.11.1/node_modules/regenerator-runtime/runtime.js:62:40)
+    at Generator.invoke [as _invoke] (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/regenerator-runtime@0.11.1/node_modules/regenerator-runtime/runtime.js:296:22)
+    at prototype.<computed> [as next] (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/regenerator-runtime@0.11.1/node_modules/regenerator-runtime/runtime.js:114:21)
+    at step (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/babel-runtime@6.26.0/node_modules/babel-runtime/helpers/asyncToGenerator.js:17:30)
+    at /Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/babel-runtime@6.26.0/node_modules/babel-runtime/helpers/asyncToGenerator.js:35:14
+    at new Promise (<anonymous>)
+[2026-07-18T17:29:31.163] [ERROR] default - error.handle error {"cause":{},"isOperational":true}
+[2026-07-18T17:29:31.163] [ERROR] default - error.handle error-- status --  undefined
+[2026-07-18T17:29:31.163] [ERROR] default - error.handle error-- message --  template not found: output/entry.page3.tpl
+[2026-07-18T17:29:31.167] [ERROR] default - error.handle error-- stack --  Error: template not found: output/entry.page3.tpl
+    at createTemplate (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:234:15)
+    at next (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/lib.js:260:7)
+    at handle (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:267:11)
+    at /Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:276:9
+    at next (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/lib.js:258:7)
+    at Object.asyncIter (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/lib.js:263:3)
+    at Environment.getTemplate (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:259:9)
+    at Environment.render (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:295:10)
+    at Environment.promisified [as renderAsync] (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/bluebird@3.7.2/node_modules/bluebird/js/release/promisify.js:223:16)
+    at _callee$ (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/koa-nunjucks-2@3.0.2/node_modules/koa-nunjucks-2/compiled.js:109:64)
+    at tryCatch (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/regenerator-runtime@0.11.1/node_modules/regenerator-runtime/runtime.js:62:40)
+    at Generator.invoke [as _invoke] (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/regenerator-runtime@0.11.1/node_modules/regenerator-runtime/runtime.js:296:22)
+    at prototype.<computed> [as next] (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/regenerator-runtime@0.11.1/node_modules/regenerator-runtime/runtime.js:114:21)
+    at step (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/babel-runtime@6.26.0/node_modules/babel-runtime/helpers/asyncToGenerator.js:17:30)
+    at /Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/babel-runtime@6.26.0/node_modules/babel-runtime/helpers/asyncToGenerator.js:35:14
+    at new Promise (<anonymous>)
+[2026-07-18T17:31:37.519] [ERROR] default - error.handle error {"cause":{},"isOperational":true}
+[2026-07-18T17:31:37.520] [ERROR] default - error.handle error-- status --  undefined
+[2026-07-18T17:31:37.521] [ERROR] default - error.handle error-- message --  template not found: output/entry.page3.tpl
+[2026-07-18T17:31:37.521] [ERROR] default - error.handle error-- stack --  Error: template not found: output/entry.page3.tpl
+    at createTemplate (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:234:15)
+    at next (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/lib.js:260:7)
+    at handle (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:267:11)
+    at /Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:276:9
+    at next (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/lib.js:258:7)
+    at Object.asyncIter (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/lib.js:263:3)
+    at Environment.getTemplate (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:259:9)
+    at Environment.render (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:295:10)
+    at Environment.promisified [as renderAsync] (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/bluebird@3.7.2/node_modules/bluebird/js/release/promisify.js:223:16)
+    at _callee$ (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/koa-nunjucks-2@3.0.2/node_modules/koa-nunjucks-2/compiled.js:109:64)
+    at tryCatch (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/regenerator-runtime@0.11.1/node_modules/regenerator-runtime/runtime.js:62:40)
+    at Generator.invoke [as _invoke] (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/regenerator-runtime@0.11.1/node_modules/regenerator-runtime/runtime.js:296:22)
+    at prototype.<computed> [as next] (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/regenerator-runtime@0.11.1/node_modules/regenerator-runtime/runtime.js:114:21)
+    at step (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/babel-runtime@6.26.0/node_modules/babel-runtime/helpers/asyncToGenerator.js:17:30)
+    at /Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/babel-runtime@6.26.0/node_modules/babel-runtime/helpers/asyncToGenerator.js:35:14
+    at new Promise (<anonymous>)
+[2026-07-18T17:31:44.135] [ERROR] default - error.handle error {"cause":{},"isOperational":true}
+[2026-07-18T17:31:44.136] [ERROR] default - error.handle error-- status --  undefined
+[2026-07-18T17:31:44.136] [ERROR] default - error.handle error-- message --  template not found: output/entry.layui.css.map.tpl
+[2026-07-18T17:31:44.136] [ERROR] default - error.handle error-- stack --  Error: template not found: output/entry.layui.css.map.tpl
+    at createTemplate (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:234:15)
+    at next (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/lib.js:260:7)
+    at handle (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:267:11)
+    at /Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:276:9
+    at next (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/lib.js:258:7)
+    at Object.asyncIter (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/lib.js:263:3)
+    at Environment.getTemplate (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:259:9)
+    at Environment.render (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:295:10)
+    at Environment.promisified [as renderAsync] (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/bluebird@3.7.2/node_modules/bluebird/js/release/promisify.js:223:16)
+    at _callee$ (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/koa-nunjucks-2@3.0.2/node_modules/koa-nunjucks-2/compiled.js:109:64)
+    at tryCatch (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/regenerator-runtime@0.11.1/node_modules/regenerator-runtime/runtime.js:62:40)
+    at Generator.invoke [as _invoke] (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/regenerator-runtime@0.11.1/node_modules/regenerator-runtime/runtime.js:296:22)
+    at prototype.<computed> [as next] (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/regenerator-runtime@0.11.1/node_modules/regenerator-runtime/runtime.js:114:21)
+    at step (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/babel-runtime@6.26.0/node_modules/babel-runtime/helpers/asyncToGenerator.js:17:30)
+    at /Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/babel-runtime@6.26.0/node_modules/babel-runtime/helpers/asyncToGenerator.js:35:14
+    at new Promise (<anonymous>)
+[2026-07-18T17:32:15.525] [ERROR] default - error.handle error {"cause":{},"isOperational":true}
+[2026-07-18T17:32:15.538] [ERROR] default - error.handle error-- status --  undefined
+[2026-07-18T17:32:15.538] [ERROR] default - error.handle error-- message --  template not found: output/entry.layui.css.map.tpl
+[2026-07-18T17:32:15.558] [ERROR] default - error.handle error-- stack --  Error: template not found: output/entry.layui.css.map.tpl
+    at createTemplate (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:234:15)
+    at next (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/lib.js:260:7)
+    at handle (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:267:11)
+    at /Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:276:9
+    at next (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/lib.js:258:7)
+    at Object.asyncIter (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/lib.js:263:3)
+    at Environment.getTemplate (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:259:9)
+    at Environment.render (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:295:10)
+    at Environment.promisified [as renderAsync] (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/bluebird@3.7.2/node_modules/bluebird/js/release/promisify.js:223:16)
+    at _callee$ (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/koa-nunjucks-2@3.0.2/node_modules/koa-nunjucks-2/compiled.js:109:64)
+    at tryCatch (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/regenerator-runtime@0.11.1/node_modules/regenerator-runtime/runtime.js:62:40)
+    at Generator.invoke [as _invoke] (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/regenerator-runtime@0.11.1/node_modules/regenerator-runtime/runtime.js:296:22)
+    at prototype.<computed> [as next] (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/regenerator-runtime@0.11.1/node_modules/regenerator-runtime/runtime.js:114:21)
+    at step (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/babel-runtime@6.26.0/node_modules/babel-runtime/helpers/asyncToGenerator.js:17:30)
+    at /Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/babel-runtime@6.26.0/node_modules/babel-runtime/helpers/asyncToGenerator.js:35:14
+    at new Promise (<anonymous>)
+[2026-07-18T17:32:19.830] [ERROR] default - error.handle error {"cause":{},"isOperational":true}
+[2026-07-18T17:32:19.830] [ERROR] default - error.handle error-- status --  undefined
+[2026-07-18T17:32:19.830] [ERROR] default - error.handle error-- message --  template not found: output/entry.page3.tpl
+[2026-07-18T17:32:19.830] [ERROR] default - error.handle error-- stack --  Error: template not found: output/entry.page3.tpl
+    at createTemplate (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:234:15)
+    at next (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/lib.js:260:7)
+    at handle (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:267:11)
+    at /Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:276:9
+    at next (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/lib.js:258:7)
+    at Object.asyncIter (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/lib.js:263:3)
+    at Environment.getTemplate (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:259:9)
+    at Environment.render (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:295:10)
+    at Environment.promisified [as renderAsync] (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/bluebird@3.7.2/node_modules/bluebird/js/release/promisify.js:223:16)
+    at _callee$ (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/koa-nunjucks-2@3.0.2/node_modules/koa-nunjucks-2/compiled.js:109:64)
+    at tryCatch (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/regenerator-runtime@0.11.1/node_modules/regenerator-runtime/runtime.js:62:40)
+    at Generator.invoke [as _invoke] (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/regenerator-runtime@0.11.1/node_modules/regenerator-runtime/runtime.js:296:22)
+    at prototype.<computed> [as next] (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/regenerator-runtime@0.11.1/node_modules/regenerator-runtime/runtime.js:114:21)
+    at step (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/babel-runtime@6.26.0/node_modules/babel-runtime/helpers/asyncToGenerator.js:17:30)
+    at /Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/babel-runtime@6.26.0/node_modules/babel-runtime/helpers/asyncToGenerator.js:35:14
+    at new Promise (<anonymous>)
+[2026-07-18T17:32:20.644] [ERROR] default - error.handle error {"cause":{},"isOperational":true}
+[2026-07-18T17:32:20.644] [ERROR] default - error.handle error-- status --  undefined
+[2026-07-18T17:32:20.644] [ERROR] default - error.handle error-- message --  template not found: output/entry.layui.css.map.tpl
+[2026-07-18T17:32:20.644] [ERROR] default - error.handle error-- stack --  Error: template not found: output/entry.layui.css.map.tpl
+    at createTemplate (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:234:15)
+    at next (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/lib.js:260:7)
+    at handle (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:267:11)
+    at /Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:276:9
+    at next (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/lib.js:258:7)
+    at Object.asyncIter (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/lib.js:263:3)
+    at Environment.getTemplate (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:259:9)
+    at Environment.render (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/nunjucks@3.2.4/node_modules/nunjucks/src/environment.js:295:10)
+    at Environment.promisified [as renderAsync] (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/bluebird@3.7.2/node_modules/bluebird/js/release/promisify.js:223:16)
+    at _callee$ (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/koa-nunjucks-2@3.0.2/node_modules/koa-nunjucks-2/compiled.js:109:64)
+    at tryCatch (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/regenerator-runtime@0.11.1/node_modules/regenerator-runtime/runtime.js:62:40)
+    at Generator.invoke [as _invoke] (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/regenerator-runtime@0.11.1/node_modules/regenerator-runtime/runtime.js:296:22)
+    at prototype.<computed> [as next] (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/regenerator-runtime@0.11.1/node_modules/regenerator-runtime/runtime.js:114:21)
+    at step (/Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/babel-runtime@6.26.0/node_modules/babel-runtime/helpers/asyncToGenerator.js:17:30)
+    at /Users/gaochunhui/Desktop/study/Full_Stack_Engineer/elpis/node_modules/.pnpm/babel-runtime@6.26.0/node_modules/babel-runtime/helpers/asyncToGenerator.js:35:14
+    at new Promise (<anonymous>)
