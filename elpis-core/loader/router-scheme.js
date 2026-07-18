@@ -39,6 +39,5 @@ module.exports = (app) => {
   fileList.forEach((file) => {
     routerSchemas = { ...routerSchemas, ...require(path.resolve(file)) };
   });
-  console.log('routerSchemas,22', routerSchemas);
-  app.routerSchemass = routerSchemas;
+  app.routerSchemas = routerSchemas;
 };

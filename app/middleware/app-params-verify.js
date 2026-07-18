@@ -19,9 +19,8 @@ module.exports = (app) => {
       JSON.stringify(headers),
       headers,
     );
-    console.log('headers,1', app.routerSchemas);
-    console.log('headers,1,path', path);
-    const routerSchema = app.routerSchema[path]?.[method?.toLowerCase()];
+
+    const routerSchema = app.routerSchemas[path]?.[method?.toLowerCase()];
     // 没有路由参数校验，直接放行
     if (!routerSchema) {
       return await next();
