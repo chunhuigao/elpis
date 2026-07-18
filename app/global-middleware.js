@@ -29,4 +29,5 @@ module.exports = (app) => {
 
   // 引入异常处理中间件
   app.use(app.middlewares.errorHandle);
+  app.use(app.middlewares.appSignVerify);
 };

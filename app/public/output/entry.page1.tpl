@@ -12,6 +12,7 @@
     <button id="submit" onclick="submitForm2()">获取</button>
   </body>
   <script src="https://unpkg.com/axios@1.6.7/dist/axios.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/js-md5@0.8.3/src/md5.min.js"></script>
   <script>
     try {
       window.env = '{{ env }}';
@@ -20,19 +21,27 @@
     }
     const submitForm = () => {
       axios
-        .get('/api/project/list', {
-          name: document.getElementById('name').value,
+        .request({
+          url: '/api/project/list',
+          method: 'get',
         })
         .then((res) => {
           console.log(res.data);
         });
     };
     const submitForm2 = () => {
+      const signKey = '123456789key';
+      const st = Date.now();
       axios
         .request({
           url: '/api/project/list',
           method: 'post',
           data: { a: 1, b: 2, c: 3 },
+          headers: {
+            'Content-Type': 'application/json',
+            s_sign: md5(`${signKey}_${st}`),
+            s_t: st,
+          },
         })
         .then((res) => {
           console.log(res.data);
