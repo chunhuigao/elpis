@@ -21,7 +21,7 @@ module.exports = (app) => {
   const middlewareDir = path.resolve(app.businessDir, `.${sep}middleware`);
 
   const fileList = glob.sync(
-    path.resolve(middlewareDir, '.${sep}**${sep}**.js'),
+    path.resolve(middlewareDir, `.${sep}**${sep}**.js`),
   );
 
   // 遍历所有文件，加载到app.middleware中

@@ -16,7 +16,7 @@ const { sep } = path;
 module.exports = (app) => {
   // 读取extend文件夹下的所有文件
   const extendDir = path.resolve(app.businessDir, `.${sep}extend`);
-  const fileList = glob.sync(path.resolve(extendDir, '.${sep}**${sep}**.js'));
+  const fileList = glob.sync(path.resolve(extendDir, `.${sep}**${sep}**.js`));
 
   // 遍历所有文件，加载到app.extend中
   const extend = {};

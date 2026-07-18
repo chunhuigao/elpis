@@ -28,7 +28,7 @@ module.exports = (app) => {
   const routerSchemeDir = path.resolve(app.businessDir, `.${sep}router-scheme`);
 
   const fileList = glob.sync(
-    path.resolve(routerSchemeDir, '.${sep}**${sep}**.js'),
+    path.resolve(routerSchemeDir, `.${sep}**${sep}**.js`),
   );
 
   // 注册所有文件中的routerScheme，使得可以使用app.routerScheme访问

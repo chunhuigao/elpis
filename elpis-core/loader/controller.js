@@ -19,12 +19,6 @@ module.exports = (app) => {
     path.resolve(controllerDir, `.${sep}**${sep}**.js`),
   );
 
-  console.log('fileList', fileList);
-  console.log(
-    'controller,1',
-    controllerDir,
-    path.resolve(controllerDir, '.${sep}**${sep}**.js'),
-  );
   // 遍历所有文件，加载到app.controller中
   const controller = {};
   fileList.forEach((file) => {
@@ -52,6 +46,5 @@ module.exports = (app) => {
       }
     }
   });
-  console.log('controller,2', controller);
-  app.controller = controller;
+  app.controllers = controller;
 };

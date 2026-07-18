@@ -5,6 +5,7 @@ module.exports = (app) => {
   const koaNumJucks = require('koa-nunjucks-2');
   app.use(
     koaNumJucks({
+      ext: 'tpl',
       path: path.join(process.cwd(), './app/public'),
       nunjucksConfig: {
         autoescape: true,

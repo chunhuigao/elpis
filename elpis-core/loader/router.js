@@ -18,7 +18,7 @@ module.exports = (app) => {
   const router = new KoaRouter();
 
   // 注册所有路由
-  const fileList = glob.sync(path.resolve(routerDir, '.${sep}**${sep}**.js'));
+  const fileList = glob.sync(path.resolve(routerDir, `.${sep}**${sep}**.js`));
 
   // 遍历所有文件，加载到router中
   (fileList || []).forEach((file) => {

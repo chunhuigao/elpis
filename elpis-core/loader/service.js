@@ -15,7 +15,7 @@ const { sep } = path;
 module.exports = (app) => {
   // 读取service文件夹下的所有文件
   const serviceDir = path.resolve(app.businessDir, `.${sep}service`);
-  const fileList = glob.sync(path.resolve(serviceDir, '.${sep}**${sep}**.js'));
+  const fileList = glob.sync(path.resolve(serviceDir, `.${sep}**${sep}**.js`));
 
   // 遍历所有文件，加载到app.service中
   const service = {};
