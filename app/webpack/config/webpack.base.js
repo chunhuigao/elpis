@@ -35,6 +35,16 @@ module.exports = {
         test: /\.js$/,
         use: {
           loader: 'babel-loader',
+          options: {
+            presets: [
+              [
+                '@babel/preset-env',
+                {
+                  modules: 'commonjs',
+                },
+              ],
+            ],
+          },
         },
         include: [path.resolve(process.cwd(), './app/pages')],
       },
