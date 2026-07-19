@@ -5,7 +5,7 @@ module.exports = (app) => {
      * @param {*} template
      */
     async randerPage(ctx) {
-      await ctx.render(`output/entry.${ctx.params.page}`, {
+      await ctx.render(`dist/entry.${ctx.params.page}`, {
         name: app.options.name,
         env: app.env.getCurrentEnv(),
       });

@@ -1,0 +1,120 @@
+const path = require('path');
+const webpack = require('webpack');
+const { VueLoaderPlugin } = require('vue-loader');
+const HtmlWebpackPlugin = require('html-webpack-plugin');
+
+// webpack基础配置
+module.exports = {
+  // 开发模式
+  mode: 'development',
+
+  // 入口文件
+  entry: {
+    'entry.page1': './app/pages/page1/entry.page1.js',
+    'entry.page2': './app/pages/page2/entry.page2.js',
+  },
+
+  // 模块配置
+  module: {
+    rules: [
+      {
+        test: /\.vue$/,
+        use: {
+          loader: 'vue-loader',
+        },
+      },
+      {
+        test: /\.less$/,
+        use: ['style-loader', 'css-loader', 'less-loader'],
+      },
+      {
+        test: /\.css$/,
+        use: ['style-loader', 'css-loader'],
+      },
+      {
+        test: /\.js$/,
+        use: {
+          loader: 'babel-loader',
+        },
+        include: [path.resolve(process.cwd(), './app/pages')],
+      },
+      {
+        test: /\.(png|jpg|jpeg|gif)$/,
+        use: [
+          {
+            loader: 'url-loader',
+            options: {
+              limit: 8192,
+              esModule: true,
+            },
+          },
+        ],
+      },
+      {
+        test: /\.(svg|ttf|eot|woff|woff2)(\?.*)?/,
+        use: ['file-loader'],
+      },
+    ],
+  },
+
+  // 输出配置
+  output: {
+    filename: 'js/[name].[chunkhash:8].bundle.js',
+    path: path.join(process.cwd(), './app/public/dist/prod'),
+    publicPath: '/dist/prod',
+    crossOriginLoading: 'anonymous',
+  },
+
+  // 解析配置
+  // 比如：import {xx} from 'xxx.js';
+  // 可以直接写为：import {xxx} from 'xxx';
+  resolve: {
+    extensions: ['.js', '.vue', '.less', '.css'],
+    alias: {
+      '@': path.resolve(__dirname, 'app'),
+      '@pages': path.resolve(process.cwd(), './app/pages'),
+    },
+  },
+
+  // 插件配置
+  plugins: [
+    // 处理Vue组件的插件
+
+    new webpack.ProgressPlugin(),
+    new VueLoaderPlugin(),
+    new webpack.ProvidePlugin({ Vue: 'vue' }),
+    new webpack.DefinePlugin({
+      __VUE_OPTIONS_API__: 'true',
+      __VUE_PROD_DEVTOOLS__: 'false',
+      __VUE_PROD_HYDRATION_MISMATCH_DETAILS__: 'false',
+    }),
+
+    new HtmlWebpackPlugin({
+      // 最终模版
+      filename: path.resolve(
+        process.cwd(),
+        './app/public/dist/',
+        'entry.page1.tpl',
+      ),
+      // 模版文件
+      template: './app/view/entry.tpl',
+      // 要注入的代码块
+      chunks: ['entry.page1'],
+    }),
+    new HtmlWebpackPlugin({
+      // 最终模版
+      filename: path.resolve(
+        process.cwd(),
+        './app/public/dist/',
+        'entry.page2.tpl',
+      ),
+      // 模版文件
+      template: './app/view/entry.tpl',
+      // 要注入的代码块
+      chunks: ['entry.page2'],
+    }),
+  ],
+
+  // 打包输出优化，压缩、代码分割、模块合并等
+  optimization: {},
+};
