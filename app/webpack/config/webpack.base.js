@@ -71,7 +71,6 @@ module.exports = {
   resolve: {
     extensions: ['.js', '.vue', '.less', '.css'],
     alias: {
-      '@': path.resolve(__dirname, 'app'),
       '@pages': path.resolve(process.cwd(), './app/pages'),
     },
   },
@@ -97,7 +96,7 @@ module.exports = {
         'entry.page1.tpl',
       ),
       // 模版文件
-      template: './app/view/entry.tpl',
+      template: path.resolve(process.cwd(), './app/view/entry.tpl'),
       // 要注入的代码块
       chunks: ['entry.page1'],
     }),
