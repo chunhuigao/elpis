@@ -15,7 +15,9 @@
     "dev": "_ENV=local nodemon ./index.js",
     "beta": "_ENV=beta nodemon ./index.js",
     "prod": "_ENV=prod nodemon ./index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build:dev": "set --max-old-space-size=8192 && node ./app/webpack/dev.js",
+    "build:prod": "node ./app/webpack/prod.js"
   },
   "dependencies": {
     "@babel/core": "^7.24.0",

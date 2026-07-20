@@ -3,7 +3,6 @@ const webpack = require('webpack');
 const { VueLoaderPlugin } = require('vue-loader');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
 const glob = require('glob');
-const { min } = require('lodash');
 
 // 获取app/pages目录下的entry.xxx.js文件
 const entryList = path.resolve(process.cwd(), './app/pages/**/entry.*.js');
@@ -92,7 +91,7 @@ module.exports = {
     ],
   },
 
-  // 输出配置
+  // 输出配置,开发和测试环境输出地址不一致
   output: {
     filename: 'js/[name].[chunkhash:8].bundle.js',
     path: path.join(process.cwd(), './app/public/dist/prod'),
