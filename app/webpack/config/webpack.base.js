@@ -2,6 +2,33 @@ const path = require('path');
 const webpack = require('webpack');
 const { VueLoaderPlugin } = require('vue-loader');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
+const glob = require('glob');
+
+// 获取app/pages目录下的entry.xxx.js文件
+const entryList = path.resolve(process.cwd(), './app/pages/**/entry.*.js');
+const entryFiles = glob.sync(entryList);
+const pageEntry = {};
+const htmlWebpackPluginPlugins = [];
+entryFiles.forEach((file) => {
+  const fileName = path.basename(file, '.js');
+  // 构造entry
+  pageEntry[fileName] = file;
+  htmlWebpackPluginPlugins.push(
+    // 构造html-webpack-plugin插件
+    new HtmlWebpackPlugin({
+      // 最终模版
+      filename: path.resolve(
+        process.cwd(),
+        './app/public/dist/',
+        `${fileName}.tpl`,
+      ),
+      // 模版文件
+      template: path.resolve(process.cwd(), './app/view/entry.tpl'),
+      // 要注入的代码块
+      chunks: [fileName],
+    }),
+  );
+});
 
 // webpack基础配置
 module.exports = {
@@ -9,10 +36,7 @@ module.exports = {
   mode: 'development',
 
   // 入口文件
-  entry: {
-    'entry.page1': './app/pages/page1/entry.page1.js',
-    'entry.page2': './app/pages/page2/entry.page2.js',
-  },
+  entry: pageEntry,
 
   // 模块配置
   module: {
@@ -98,30 +122,7 @@ module.exports = {
       __VUE_PROD_HYDRATION_MISMATCH_DETAILS__: 'false',
     }),
 
-    new HtmlWebpackPlugin({
-      // 最终模版
-      filename: path.resolve(
-        process.cwd(),
-        './app/public/dist/',
-        'entry.page1.tpl',
-      ),
-      // 模版文件
-      template: path.resolve(process.cwd(), './app/view/entry.tpl'),
-      // 要注入的代码块
-      chunks: ['entry.page1'],
-    }),
-    new HtmlWebpackPlugin({
-      // 最终模版
-      filename: path.resolve(
-        process.cwd(),
-        './app/public/dist/',
-        'entry.page2.tpl',
-      ),
-      // 模版文件
-      template: './app/view/entry.tpl',
-      // 要注入的代码块
-      chunks: ['entry.page2'],
-    }),
+    ...htmlWebpackPluginPlugins,
   ],
 
   // 打包输出优化，压缩、代码分割、模块合并等
