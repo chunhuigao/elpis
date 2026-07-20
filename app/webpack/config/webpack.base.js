@@ -3,6 +3,7 @@ const webpack = require('webpack');
 const { VueLoaderPlugin } = require('vue-loader');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
 const glob = require('glob');
+const { min } = require('lodash');
 
 // 获取app/pages目录下的entry.xxx.js文件
 const entryList = path.resolve(process.cwd(), './app/pages/**/entry.*.js');
@@ -106,6 +107,7 @@ module.exports = {
     extensions: ['.js', '.vue', '.less', '.css'],
     alias: {
       '@pages': path.resolve(process.cwd(), './app/pages'),
+      '@common': path.resolve(process.cwd(), './app/pages/common'),
     },
   },
 
@@ -126,5 +128,36 @@ module.exports = {
   ],
 
   // 打包输出优化，压缩、代码分割、模块合并等
-  optimization: {},
+  optimization: {
+    /**
+     * 代码分割策略
+     * 1、vendor:第三方组件库
+     * 2、common：组建公共部分
+     * 3、entry:入口文件部分
+     */
+
+    splitChunks: {
+      chunks: 'all', // 同步异步进行分割
+      maxAsyncRequests: 5, // 最大异步请求数量
+      maxInitialRequests: 10, // 最大初始请求数量
+      cacheGroups: {
+        vendor: {
+          //定义哪些是 第三方组件库
+          test: /[\\/]node_modules[\\/]/,
+          name: 'vendor', // 模块名称
+          priority: 20, // 优先级,数字越大,优先级越高,先分割第三方组件库
+          enforce: true, // 强制优先分割第三方组件库
+          reuseExistingChunk: true, // 重用已存在的代码块
+        },
+        common: {
+          //定义哪些是 组件公共部分
+          name: 'common', // 模块名称
+          minChunks: 2, // 最小公共次数,默认是1
+          minSize: 1, // 最小公共大小,默认是0,单位是字节
+          priority: 10, // 优先级,数字越大,优先级越高,先分割公共部分
+          reuseExistingChunk: true, // 重用已存在的代码块
+        },
+      },
+    },
+  },
 };
