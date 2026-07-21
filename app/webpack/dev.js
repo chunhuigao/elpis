@@ -40,7 +40,7 @@ app.use(
 // 引用hotMiddlewareReplacement中间件
 app.use(
   hotMiddlewareReplacement(compiler, {
-    path: `${DEV_SERVICE_CONDIF.PUBLIC_PATH}`,
+    path: DEV_SERVICE_CONDIF.HMR_PATH,
     log: () => {},
   }),
 );

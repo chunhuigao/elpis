@@ -1,10 +1,11 @@
 const merge = require('webpack-merge');
 const baseConfig = require('./webpack.base.js');
 const path = require('path');
+const webpack = require('webpack');
 
 const DEV_SERVICE_CONDIF = {
   HOST: 'localhost',
-  PORT: 3001,
+  PORT: 3002,
   HMR_PATH: '/__webpack_hmr',
   TIMEOUT: 10000,
 };
@@ -14,14 +15,13 @@ const DEV_SERVICE_CONDIF = {
  *
  */
 
-
 Object.keys(baseConfig.entry).forEach((key) => {
   // 第三方包不作为 hot module replacement
   if (key !== 'vendor') {
-    baseConfig.entry(key) = [
-      baseConfig.entry(key),
-      `webpack-dev-server/client?http://${DEV_SERVICE_CONDIF.HOST}:${DEV_SERVICE_CONDIF.PORT}`,  
-    ]
+    baseConfig.entry[key] = [
+      baseConfig.entry[key],
+      `webpack-hot-middleware/client?path=http://${DEV_SERVICE_CONDIF.HOST}:${DEV_SERVICE_CONDIF.PORT}${DEV_SERVICE_CONDIF.HMR_PATH}&timeout=${DEV_SERVICE_CONDIF.TIMEOUT}&reload=true`,
+    ];
   }
 });
 
@@ -32,8 +32,8 @@ const webpackConfig = merge.smart(baseConfig, {
   // 设置模式为开发环境
   mode: 'development',
   output: {
-    filename: '[name]_[hash:8].bundle.js',
-    path: path.resolve(process.cwd(), './app/public/dist/dev'), //存储路径
+    filename: 'js/[name]_[chunkhash:8].bundle.js',
+    path: path.resolve(process.cwd(), './app/public/dist/dev/'), //存储路径
     publicPath: `http://${DEV_SERVICE_CONDIF.HOST}:${DEV_SERVICE_CONDIF.PORT}/public/dist/dev/`,
     globalObject: 'this',
   },
@@ -48,6 +48,6 @@ const webpackConfig = merge.smart(baseConfig, {
 });
 
 module.exports = {
-  webpackConfig,
+  webpackDevConfig: webpackConfig,
   DEV_SERVICE_CONDIF,
 };
