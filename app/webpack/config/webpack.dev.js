@@ -31,6 +31,8 @@ Object.keys(baseConfig.entry).forEach((key) => {
 const webpackConfig = merge.smart(baseConfig, {
   // 设置模式为开发环境
   mode: 'development',
+  // 开启 source map
+  devtool: 'eval-cheap-module-source-map',
   output: {
     filename: 'js/[name]_[chunkhash:8].bundle.js',
     path: path.resolve(process.cwd(), './app/public/dist/dev/'), //存储路径
