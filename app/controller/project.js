@@ -17,5 +17,11 @@ module.exports = (app) => {
       app.logger.info(res);
       this.success(ctx, res);
     }
+
+    async getTableList(ctx) {
+      const { project: projectService } = app.service;
+      const res = await projectService.getTableList();
+      this.success(ctx, res);
+    }
   };
 };

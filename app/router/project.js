@@ -8,4 +8,10 @@ module.exports = (app, router) => {
     '/api/project/list',
     projectController.postProjectList.bind(projectController),
   );
+
+  // 列表信息
+  router.get(
+    '/api/table/list',
+    projectController.getTableList.bind(projectController),
+  );
 };

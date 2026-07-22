@@ -17,7 +17,7 @@ const curl = ({
 }) => {
   //签名处理
   const sk = '123456789key';
-  const st = new Date().now();
+  const st = Date.now();
 
   // 请求参数构造
   const axiosParams = {
@@ -44,8 +44,10 @@ const curl = ({
           ElMessage.error('请求参数异常');
         } else if (code === 405) {
           ElMessage.error('请求不合法');
-        } else {
+        } else if (code === 5000) {
           ElMessage.error(message);
+        } else {
+          ElMessage.error(errorMessage);
         }
         return Promise.resolve({
           success,
