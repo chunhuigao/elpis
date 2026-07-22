@@ -107,6 +107,9 @@ module.exports = {
     alias: {
       '@pages': path.resolve(process.cwd(), './app/pages'),
       '@common': path.resolve(process.cwd(), './app/pages/common'),
+      '@store': path.resolve(process.cwd(), './app/pages/store'),
+      '@router': path.resolve(process.cwd(), './app/pages/router'),
+      '@assets': path.resolve(process.cwd(), './app/pages/assets'),
     },
   },
 
@@ -116,7 +119,7 @@ module.exports = {
 
     new webpack.ProgressPlugin(),
     new VueLoaderPlugin(),
-    new webpack.ProvidePlugin({ Vue: 'vue' }),
+    new webpack.ProvidePlugin({ Vue: 'vue', axios: 'axios' }),
     new webpack.DefinePlugin({
       __VUE_OPTIONS_API__: 'true',
       __VUE_PROD_DEVTOOLS__: 'false',

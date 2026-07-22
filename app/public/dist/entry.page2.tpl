@@ -6,7 +6,7 @@
     <title>Document</title>
     <link rel="stylesheet" href="/static/normalize.css" />
     <link rel="icon" type="image/x-icon" href="/static/logo.png" />
-  <script defer src="http://localhost:3002/public/dist/dev/js/vendor_595ee08a.bundle.js"></script><script defer src="http://localhost:3002/public/dist/dev/js/common_912ef8c5.bundle.js"></script><script defer src="http://localhost:3002/public/dist/dev/js/entry.page2_2a1d872e.bundle.js"></script></head>
+  <script defer src="http://localhost:3002/public/dist/dev/js/vendor_53f80eba.bundle.js"></script><script defer src="http://localhost:3002/public/dist/dev/js/common_b5d6329f.bundle.js"></script><script defer src="http://localhost:3002/public/dist/dev/js/entry.page2_41434ee0.bundle.js"></script></head>
   <body>
     <div id="root"></div>
   </body>
